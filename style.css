@@ -1,0 +1,67 @@
+body {
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: monospace;
+    transition: all 0.5s ease;
+}
+
+#clock {
+    color: inherit;
+    font-weight: 100;
+    font-size: 100px;
+}
+
+#date {
+    color: inherit;
+    font-weight: lighter;
+    font-size: 30px;
+}
+
+button {
+    padding: 15px;
+    border: 0px;
+    border-radius: 30px;
+    background-color: white;
+    margin-top: 50px;
+    font-size: 15px;
+    font-family: 'Courier New';
+}
+
+button:hover {
+    color: gray;
+    box-shadow: inset;
+}
+
+.dark-mode {
+    background-color: black;
+    color: rgb(255, 255, 255);
+}
+
+.dark-mode #date {
+    color: gray;
+}
+
+.light-mode {
+    color: rgb(19, 16, 16);
+    background-color: white;
+    
+}
+
+.light-mode #date {
+    color: gray;
+}
+
+.magic-mode {
+    background: linear-gradient(pink,white,white,violet);
+    color:rgb(211, 139, 211);
+}
+
+.magic-mode #date {
+    color: rgb(188, 122, 188);
+}
+
